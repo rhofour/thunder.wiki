@@ -10,3 +10,4 @@ other features, and then set Ψ_j to the mean squared error for that regression.
 ## EM-algorithm
 This is where most of the work is.
 A good write up of the EM algorithm for FA is [here](http://www0.cs.ucl.ac.uk/staff/ucacsjp/Resources/EMAlgorithm.pdf).
+The R code for doing this is [here.](https://github.com/SurajGupta/r-source/blob/master/src/library/stats/R/factanal.R)
