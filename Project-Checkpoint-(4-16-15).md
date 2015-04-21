@@ -1,0 +1,1 @@
+To date, we have installed and configured Spark and Thunder, implemented helper functions for pivoting and decomposing distributed matrices, and implemented the base case of LU decomposition. To continue 
